@@ -1,7 +1,6 @@
 from googleapiclient.discovery import build
 
-#api_key = "AIzaSyBcSy3Qew2L2jhBdx3mS0fUWbbpCF4ML-U"
-api_key = "AIzaSyANR9y1WTiDazTWRJsY1voec9d6qbxv25c"
+api_key = "your_key"
 
 youtube = build('youtube','v3', developerKey=api_key)
 
